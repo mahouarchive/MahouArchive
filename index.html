@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A simple blank HTML page">
-    <meta name="author" content="Your Name">
-    <title>The name of your site here</title>
+    <meta name="description" content="Posts from Mahou Archive">
+    <meta name="author" content="Mahou Archive">
+    <title>Mahou Archive</title>
     <!-- THIS IS THE CSS !-->
 <style>
     /* user styles */
@@ -275,7 +275,13 @@ feel free to play around with the order!
   margin-right: auto;
 }
     
+    main { min-width: 0; overflow-wrap: anywhere; }
+    article { border-top: 1px dashed #aa83d6; padding: 1.5rem 0; }
+    article img { width: 100%; max-height: 480px; object-fit: contain; }
+    article p { white-space: pre-wrap; line-height: 1.65; }
+    #more { background: #fceaff; color: #13092D; padding: .6rem 1rem; cursor: pointer; }
 </style>
+<script defer src="posts.js"></script>
 <script type="text/javascript">
     // <![CDATA[
     var colours=new Array("#a6f", "#60f", "#60f", "#a6f", "#ccc"); // colours for top, right, bottom and left borders and background of bubbles
@@ -474,63 +480,31 @@ feel free to play around with the order!
 </head>
 <body>
     
-    <div id="container"><div id="topBar"><marquee>You can put some message here</marquee></div>
+    <div id="container"><div id="topBar"><marquee>✧ Mahou Archive ✧</marquee></div>
     <div id="headerArea">
         <div id="header" style="height: 84px;"></div>
         <nav id="navbar" style="margin-bottom: 0px;">
             <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Link 1</a></li>
-                <li><a href="#">Link 2</a></li>
-                <li><a href="#">Link 3</a></li>
-                <li><a href="#">Link 4</a></li>
-                <li><a href="#">Link 5</a></li>
+                <li><a href="./">Home</a></li>
+                <li><a href="https://github.com/mahouarchive/MahouArchive/issues?q=is%3Aissue+author%3Amahouarchive">Archive on GitHub</a></li>
+                <li><a href="https://github.com/mahouarchive/MahouArchive/issues/new?template=post.yml">Write a post</a></li>
             </ul>
         </nav>
     </div>
-
     <div id="flex">
-        <aside id="leftSidebar" style="margin-right: 10px;">
-            <h2>LIST BOX</h2>
-            <div class="box">
-                <p>Put some text here</p>
-                <ul style="padding-left:10px;">
-                    <li>Add templates</li>
-                    <li>Add links</li>
-                    <li>Add credits</li>
-                </ul>
-            </div>
-            <h2>Title in h2</h2>
-            <h3>Title in h3</h3>
-            <ul>
-                <li><a href="https://sadgrlonline.github.io/html-cheatsheet/" target="_blank">HTML Cheatsheet</a>
-                </li><li><a href="/sadgrl/webmastery/webmaster-links.html" target="_blank">Webmaster Links</a></li>
-                <li><a href="/sadgrl/webmastery/downloads/tiledbgs.html" target="_blank">Tiled BGs</a></li>
-                <li><a href="/sadgrl/webmastery/downloads/fonts.html" target="_blank">Fonts</a></li>
-                <li><a href="/sadgrl/projects/ideas/" target="_blank">Site Ideas</a></li>
-            </ul>
-        </aside>
         <main>
-            <h1>Text in h1</h1>
-            <p><strong>Please read this first!</strong></p>
-            <p> - Cat Ipsum - </p>
-            <p><img src="gato.png" width="100%"></p>
-            <p>Rub my belly hiss swipe at owner's legs sniff catnip and act crazy growl at dogs in my sleep sit on the laptop for hiss at vacuum cleaner i like to spend my days sleeping and eating fishes that my human fished for me.</p>
-
-            <p>Head nudges eat my own ears. Hey! you there, with the hands why can't i catch that stupid red dot, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff, or roll over and sun my belly curl up and sleep on the freshly laundered towels.</p>
-<img src="https://pixelsafari.neocities.org/dividers/blackpurpleheart.png" class="center">
-
+            <h1>Latest posts</h1>
+            <div id="posts"></div>
+            <p id="status" role="status"></p>
+            <button id="more" hidden>Older posts</button>
+            <noscript>Open the archive on GitHub to read posts.</noscript>
+            <img src="https://pixelsafari.neocities.org/dividers/blackpurpleheart.png" class="center" alt="">
         </main>
-        <aside id="rightSidebar" style="margin-left: 10px;">
-            <h2>Title</h2>
-            <div class="box">
-                <p>Lorem ipsum</p>
-        </aside>
-    </div>
-    <footer id="footer" style="margin-top: 10px;">Design by re-nata. Base theme by sadgrlonline</footer>
+    </div>    <footer id="footer" style="margin-top: 10px;">Design by re-nata. Base theme by sadgrlonline</footer>
 </div>
 
 
 
 </body>
 </html>
+

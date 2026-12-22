@@ -1,0 +1,18 @@
+name: Write a post
+description: Publish to Mahou Archive
+body:
+  - type: markdown
+    attributes:
+      value: "Use the issue title as your headline. Creating this issue makes it public. Only posts by mahouarchive appear on the site. Close the issue to hide it from the site."
+  - type: textarea
+    id: header
+    attributes:
+      label: Header picture
+      description: Drag or paste one picture here, or enter an HTTPS image URL. Wait for uploads to finish.
+  - type: textarea
+    id: post
+    attributes:
+      label: Post
+      description: Write your post in plain text. Separate paragraphs with a blank line.
+    validations:
+      required: true
